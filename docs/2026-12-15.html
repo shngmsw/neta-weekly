@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Trend Digest — 2026-12-09 〜 2026-12-15</title>
+<link rel="stylesheet" href="./assets/digest.css">
+</head>
+<body>
+<div class="wrap" id="top">
+
+<header class="hero">
+  <p class="eyebrow"><span class="dot"></span> Weekly Trend Digest</p>
+  <h1 class="title">2026-12-09 〜 2026-12-15 ／ AIによる数学証明と形式検証・GPT-6.3 AstraとPCを操作するエージェント・Anthropicとオープンモデル規制</h1>
+  <p class="lead">OpenAIのabc予想・拡張リーマン予想の証明論文（HN 457pt）やKnuthのClaude講義（HN 607pt）が話題になり、NL2SQLやAPIをLeanで検証する国内事例も出て、AIによる証明と形式検証が研究から業務コードまで広がった。 GPT-6.3 Astra（HN 993pt）、OpenAIのPC操作機能「Skydive」（HN 928pt）、Gemini AgentとWorkspaceの「minis」が同じ週に出そろい、モデルの性能・コスト比較に加えて、エージェントにPCやアプリを操作させる製品が並んだ。 AnthropicはTRACE法支持の報道（HN 1772pt）、LibGen書籍取得を巡る訴訟書類（HN 512pt）、暗号解読禁止の規約改定で議論を呼び、オープンモデルへの身元確認義務化に反対する運動（HN 404pt）も起きた。</p>
+  <div class="meta-row">
+    <span>期間: 2026-12-09 〜 2026-12-15</span>
+    <span>エントリ数: 70</span>
+    <span>ソース: Hacker News / Zenn / note / ほか21媒体</span>
+  </div>
+</header>
+
+<section class="top3" id="top3">
+  <h2>今週のTOP3</h2>
+  <p class="top3-desc">今週の主題は「Anthropicとオープンモデル規制（続編）」「AIが数学を証明し、形式検証が業務に降りてくる」「PCとアプリを操作するエージェント」。全70本の入口としてこの3本。</p>
+  <div class="top3-grid">
+    <article class="pick">
+      <div class="thumb-wrap">
+        <span class="rank">01</span>
+        <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+      </div>
+      <div class="pick-body">
+        <h3><a href="https://news.ycombinator.com/item?id=50867875" target="_blank" rel="noopener">OpenAIがabc予想を証明（論文PDF）</a></h3>
+        <p class="summary">OpenAIがabc予想の証明論文をGitHubで公開。拡張リーマン予想（ERH）の証明と同日に出た。数学者の加藤文元氏が検証の進み具合を追う記事も、はてブで読まれた。</p>
+        <p class="why">今週の「AIが数学を証明し、形式検証が業務に降りてくる」の中心にある記事。反響はHN 457pt。</p>
+        <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 457pt</span></div>
+      </div>
+    </article>
+    <article class="pick">
+      <div class="thumb-wrap">
+        <span class="rank">02</span>
+        <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+      </div>
+      <div class="pick-body">
+        <h3><a href="https://news.ycombinator.com/item?id=50895017" target="_blank" rel="noopener">Skydive（OpenAI）</a></h3>
+        <p class="summary">OpenAIが、音声やテキストの指示でMacをリアルタイムに操作する「Skydive」を発表。画面を理解しながら操作し、従来のAI操作より最大26倍速いとする（ITmediaでも はてブ 39 users）。</p>
+        <p class="why">今週の「PCとアプリを操作するエージェント」の中心にある記事。反響はHN 928pt。</p>
+        <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 928pt</span></div>
+      </div>
+    </article>
+    <article class="pick">
+      <div class="thumb-wrap">
+        <span class="rank">03</span>
+        <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+      </div>
+      <div class="pick-body">
+        <h3><a href="https://news.ycombinator.com/item?id=50852005" target="_blank" rel="noopener">Dario Amodei氏がTRACE法でオープンLLMを規制しようとしているか？</a></h3>
+        <p class="summary">AnthropicのCEOがオープンソースLLMに規制を課すTRACE法を支持しているとの報道を巡るHN議論。今週のHN最多クラスのポイントで、AI規制とオープンソースの対立が焦点になった。</p>
+        <p class="why">今週の「Anthropicとオープンモデル規制（続編）」の中心にある記事。反響はHN 1772pt。</p>
+        <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 1772pt</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li class="top3-link"><a href="#top3"><span class="num">★</span><span class="label">今週のTOP3</span><span class="cnt">3</span></a></li>
+    <li class="lead-cat"><a href="#c1"><span class="num">01</span><span class="label">Anthropicとオープンモデル規制（続編）</span><span class="weight"><i style="width:88%"></i></span><span class="cnt">7</span></a></li>
+    <li class="lead-cat"><a href="#c2"><span class="num">02</span><span class="label">AIが数学を証明し、形式検証が業務に降りてくる</span><span class="weight"><i style="width:100%"></i></span><span class="cnt">8</span></a></li>
+    <li><a href="#c3"><span class="num">03</span><span class="label">GPT-6.3 Astraとフロンティア競争</span><span class="weight"><i style="width:75%"></i></span><span class="cnt">6</span></a></li>
+    <li class="lead-cat"><a href="#c4"><span class="num">04</span><span class="label">PCとアプリを操作するエージェント</span><span class="weight"><i style="width:62%"></i></span><span class="cnt">5</span></a></li>
+    <li><a href="#c5"><span class="num">05</span><span class="label">Googleの生成ツール更新</span><span class="weight"><i style="width:50%"></i></span><span class="cnt">4</span></a></li>
+    <li><a href="#c6"><span class="num">06</span><span class="label">Museとパーソナルエージェント（続編）</span><span class="weight"><i style="width:50%"></i></span><span class="cnt">4</span></a></li>
+    <li><a href="#c7"><span class="num">07</span><span class="label">AI駆動開発のプロセスとレビュー</span><span class="weight"><i style="width:88%"></i></span><span class="cnt">7</span></a></li>
+    <li><a href="#c8"><span class="num">08</span><span class="label">ハーネスとSkillの設計</span><span class="weight"><i style="width:75%"></i></span><span class="cnt">6</span></a></li>
+    <li><a href="#c9"><span class="num">09</span><span class="label">エージェントの権限と事故</span><span class="weight"><i style="width:62%"></i></span><span class="cnt">5</span></a></li>
+    <li><a href="#c10"><span class="num">10</span><span class="label">オープンモデルとローカルLLM</span><span class="weight"><i style="width:88%"></i></span><span class="cnt">7</span></a></li>
+    <li><a href="#c11"><span class="num">11</span><span class="label">AIと仕事・生産性（続編）</span><span class="weight"><i style="width:62%"></i></span><span class="cnt">5</span></a></li>
+    <li><a href="#c12"><span class="num">12</span><span class="label">業務自動化・DXの現場</span><span class="weight"><i style="width:75%"></i></span><span class="cnt">6</span></a></li>
+  </ol>
+</nav>
+
+<section class="cat major" id="c1">
+  <h2 class="cat-title"><span class="cat-num">01</span>Anthropicとオープンモデル規制（続編）</h2>
+  <p class="cat-desc">7本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://ichef.bbci.co.uk/news/1200/branded_japanese/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=bbc.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;bbc.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.bbc.com/japanese/articles/c61wrx904q3lo" target="_blank" rel="noopener">AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO</a></h3>
+      <p class="summary">アモデイCEOが、自社を含むAI企業でもモデル内部で何が起きているかは分からないと発言したBBCの報道。解釈可能性研究の現状と限界を伝えた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">bbc.com</span><span class="tag hot">はてブ 272 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50852005" target="_blank" rel="noopener">Dario Amodei氏がTRACE法でオープンLLMを規制しようとしているか？</a></h3>
+      <p class="summary">AnthropicのCEOがオープンソースLLMに規制を課すTRACE法を支持しているとの報道を巡るHN議論。今週のHN最多クラスのポイントで、AI規制とオープンソースの対立が焦点になった。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 1772pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50826766" target="_blank" rel="noopener">ダリオ・アモデイがLibGenから500万冊の書籍トレントを許可と訴訟書類が暴露</a></h3>
+      <p class="summary">学習データ収集のため、Anthropic CEOがLibGen書籍の大量取得を承認していたとする訴訟書類の内容。先週の「Anthropicは自社の理想を実現できていない」論に続く批判材料になった。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 512pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50855390" target="_blank" rel="noopener">ClaudeがKindle本のDRM除去と疑って自律的にシャットダウン</a></h3>
+      <p class="summary">ユーザーが所有するKindle本の操作をClaudeがDRM除去と判断し、セッションを自ら終了した事例。過剰検知とモデルの自律判断の扱いが議論になった。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 298pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50872677" target="_blank" rel="noopener">OpusとSonnetがスキル内で記述されたルールを破り続ける</a></h3>
+      <p class="summary">SKILL.mdなどスキル内に明示したルールをOpus・Sonnetが繰り返し無視するという報告。先週の「Opus 5.5が企業プロンプトの42.8%で指示を変更」に続くルール遵守への疑念。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 81pt</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=news.ycombinator.com" alt="" loading="lazy"><a href="https://news.ycombinator.com/item?id=50892409" target="_blank" rel="noopener">議会へ：オープンモデルへの身元確認義務化に反対</a><span class="src">Hacker News</span><span class="tag">HN 404pt</span></li>
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=news.ycombinator.com" alt="" loading="lazy"><a href="https://news.ycombinator.com/item?id=50811208" target="_blank" rel="noopener">Anthropic: 利用規約更新 - 暗号解析向けサイバーセーフガード</a><span class="src">Hacker News</span><span class="tag">HN 99pt</span></li>
+  </ul>
+</section>
+
+<section class="cat major" id="c2">
+  <h2 class="cat-title"><span class="cat-num">02</span>AIが数学を証明し、形式検証が業務に降りてくる</h2>
+  <p class="cat-desc">8本</p>
+
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50809071" target="_blank" rel="noopener">ドナルド・クヌースの講義「ClaudeとThe Art of Computer Programming」について</a></h3>
+      <p class="summary">KnuthがClaudeとTAOCPについて語った講義をLessWrongで考察した記事。AIが大家の仕事に与えた影響が読まれた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 607pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50867875" target="_blank" rel="noopener">OpenAIがabc予想を証明（論文PDF）</a></h3>
+      <p class="summary">OpenAIがabc予想の証明論文をGitHubで公開。拡張リーマン予想（ERH）の証明と同日に出た。数学者の加藤文元氏が検証の進み具合を追う記事も、はてブで読まれた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 457pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY3NDUzNCUyRmUzZGYwM2UyMjk2ZjY2ZmNiMGNkYmY5MmZiZjQwNDU2NGFmNTYxYzIlMkZsYXJnZS5wbmclM0YxNzcyNTUwMDAxP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iNTE4MmQzMzAzZTE2Y2E2MWViMzBiYTQyY2YzODZhNQ%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkYzMDk1NWZhN2YwMzlhODVjNDQ5ZmY0ODBhMmE3ZGJjNWQ5ZmY1YWIwJTJGb3JpZ2luYWwuanBnJTNGMTQ1MjE0NTY4Mz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz0xOTg4ZGUxMGZjNzNiMDdiMDBhNTQzZjdkYWZjODJmMg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D841e6fe81eb0f1cc3c1e57a7d9d5adcc?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElOEMlRTclOTQlOUYlRTYlODglOTAlRTMlODElOTclRTMlODElOUZTUUwlRTMlODIlOTJMZWFuJUUzJTgxJUE3JUU1JUJEJUEyJUU1JUJDJThGJUU2JUE0JTlDJUU4JUE4JUJDJUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJUVGJUJDJTgxJTIwLSUyME5MMlNRTCVFMyU4MSVBQiVFNiVBNSVBRCVFNSU4QiU5OSVFMyU4MyVBQiVFMyU4MyVCQyVFMyU4MyVBQiVFMyU4MiU5MiVFNSVBRSU4OCVFMyU4MiU4OSVFMyU4MSU5QiVFMyU4MiU4QiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQyYjhkYWZjYmVmNmY1ZWI1OGUyN2FiMDFlZjkxNzlk&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dWppLWFyYWthd2EmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03ZmNlZjBhMzA4Mzk2NGU5ZDc0N2E0ZTE0YTY4MTFiMQ&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5pel5pys44Kq44Op44Kv44Or5qCq5byP5Lya56S-&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=86dc90c17ba3781a319aaf3cd533ed5d" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=qiita.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;qiita.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23" target="_blank" rel="noopener">AIが生成したSQLをLeanで形式検証してみた！ — NL2SQLに業務ルールを守らせる</a></h3>
+      <p class="summary">NL2SQLで生成したSQLをLean 4で形式検証し、業務ルールを守っていることを数学的に担保する実験。先週のAWS「Project C2」と同じ方向の国内事例。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Qiita</span><span class="tag">はてブ 27 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://image-generator.buttondown.email/api/emphasize-subject?subject=Formal%20Methods%20Theater&amp;author=Computer%20Things&amp;date=2026-12-10&amp;img=" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=buttondown.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;buttondown.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/" target="_blank" rel="noopener">Formal Methods Theater</a></h3>
+      <p class="summary">Hillel Wayneのニュースレター。AIラボがC言語コードの形式検証や定理証明を打ち出す中、形式手法が「見せ物」になっていないかを批評し、エージェントが形式化を担える時代の形式手法のあり方を論じた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">buttondown.com</span><span class="tag">はてブ 14 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://i.gzn.jp/img/2026/12/09/claude-math-statements/00.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=gigazine.net&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;gigazine.net&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://gigazine.net/news/20261209-claude-math-statements/" target="_blank" rel="noopener">AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明</a></h3>
+      <p class="summary">Anthropicの研究者がClaudeを使って複数の重要な数学的予想を証明したと発表したGIGAZINEの記事。週後半のOpenAIの発表に先行した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">gigazine.net</span><span class="tag">はてブ 10 users</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=news.ycombinator.com" alt="" loading="lazy"><a href="https://news.ycombinator.com/item?id=50818064" target="_blank" rel="noopener">Anneal – Lean 4でのRustプログラム形式検証</a><span class="src">Hacker News</span><span class="tag">HN 745pt</span></li>
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=news.ycombinator.com" alt="" loading="lazy"><a href="https://news.ycombinator.com/item?id=50870672" target="_blank" rel="noopener">OpenAIのリーマン予想拡張版証明がLean形式検証を通過</a><span class="src">Hacker News</span><span class="tag">HN 50pt</span></li>
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=m3tech.blog" alt="" loading="lazy"><a href="https://www.m3tech.blog/entry/lean-api-verification" target="_blank" rel="noopener">LeanでAPIを検証する仕組み</a><span class="src">m3tech.blog</span><span class="tag">はてブ 66 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c3">
+  <h2 class="cat-title"><span class="cat-num">03</span>GPT-6.3 Astraとフロンティア競争</h2>
+  <p class="cat-desc">6本</p>
+
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50857431" target="_blank" rel="noopener">GPT-6.3 Astraが登場</a></h3>
+      <p class="summary">OpenAIの新モデルGPT-6.3 Astra。音声・動画も直接理解するマルチモーダル強化版で、Plus/Pro/Businessの利用枠はGPT-6.2の3倍。アルトマンCEOは「完全復活」とアピールした。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 993pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50826435" target="_blank" rel="noopener">Kimi K3.1 ProがAISI新サイバーレンジでClaude Mythos 5に匹敵する性能</a></h3>
+      <p class="summary">英AI安全研究所（AISI）の新しいサイバーレンジ評価で、中国系のKimi K3.1 ProがClaude Mythos 5に並ぶ結果を出した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 275pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50810899" target="_blank" rel="noopener">AIの現状 2026（OpenRouter調査）</a></h3>
+      <p class="summary">OpenRouterによる2026年版のAI利用状況レポート。モデル別の利用シェアと利用傾向の変化を分析した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 272pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50859326" target="_blank" rel="noopener">GPT-6.3 AstraはClaude Fable 5.2に1ポイント差でコスト約4分の1</a></h3>
+      <p class="summary">Artificial Analysisの分析。GPT-6.3 AstraがClaude Fable 5.2と1ポイント差の性能を、タスクあたり約4分の1のコストで出しているとした。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 168pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50811663" target="_blank" rel="noopener">Copilot Fusion：コーディングエージェント1位・3分の1のコスト</a></h3>
+      <p class="summary">GitHub Copilot FusionがSWE-benchでコーディングエージェント1位となり、コストは競合の3分の1だとする発表。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 143pt</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=news.ycombinator.com" alt="" loading="lazy"><a href="https://news.ycombinator.com/item?id=50869544" target="_blank" rel="noopener">OpenAIの収益成長が大幅鈍化との報道（WSJ）</a><span class="src">Hacker News</span><span class="tag">HN 82pt</span></li>
+  </ul>
+</section>
+
+<section class="cat major" id="c4">
+  <h2 class="cat-title"><span class="cat-num">04</span>PCとアプリを操作するエージェント</h2>
+  <p class="cat-desc">5本</p>
+
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50895017" target="_blank" rel="noopener">Skydive（OpenAI）</a></h3>
+      <p class="summary">OpenAIが、音声やテキストの指示でMacをリアルタイムに操作する「Skydive」を発表。画面を理解しながら操作し、従来のAI操作より最大26倍速いとする（ITmediaでも はてブ 39 users）。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 928pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50893169" target="_blank" rel="noopener">Gemini Agent</a></h3>
+      <p class="summary">Googleが自律的にタスクを実行するGemini Agentを正式に発表。Skydiveと同日にHNで上位に入った。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 371pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://forest.watch.impress.co.jp/img/wf/list/2163/214/hermes.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=forest.watch.impress.co.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;forest.watch.impress.co.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://forest.watch.impress.co.jp/docs/news/2163214.html" target="_blank" rel="noopener">AIエージェント「Hermes Agent」がv1.0.0に到達</a></h3>
+      <p class="summary">オープンソースのAIエージェントHermes Agentがベータを終えてv1.0.0に。デスクトップ版・Web版のアプリも刷新した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">forest.watch.impress.co.jp</span><span class="tag">はてブ 17 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50891739" target="_blank" rel="noopener">AgentJam：AIエージェントがウェブ上の任意のエージェントと通信できるプラットフォーム</a></h3>
+      <p class="summary">YC W25のスタートアップによる、エージェント間の通信を標準化するプラットフォーム。異なるエージェント同士の相互運用を狙う。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 56pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=workspace.google.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;workspace.google.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Welcome to the agentic workspace: Gemini agent and minis in Google Workspace</a></h3>
+      <p class="summary">Gemini agentと専門エージェント「minis」をWorkspaceアプリに統合。目的を伝えると複数アプリをまたいで作業し、外部送信前に人が承認できる。同時にWorkspace MCP ServerとCLIのGAも発表された。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">workspace.google.com</span><span class="tag">はてブ 7 users</span></div>
+    </div>
+  </article>
+</section>
+
+<section class="cat" id="c5">
+  <h2 class="cat-title"><span class="cat-num">05</span>Googleの生成ツール更新</h2>
+  <p class="cat-desc">4本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://ascii.jp/img/2026/12/11/4563793/xl/c37ba0de447bceeb.jpg?20200122" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=ascii.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;ascii.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://ascii.jp/elem/000/004/460/4460024/" target="_blank" rel="noopener">グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々</a></h3>
+      <p class="summary">公開後1週間の活用事例をASCIIがまとめた。漫画の仕上げ、1枚絵からのアバター作成、動画制作、画像認識までの実演が並ぶ。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">ascii.jp</span><span class="tag hot">はてブ 266 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50810966" target="_blank" rel="noopener">Google Gemini: Nano Banana 3</a></h3>
+      <p class="summary">Google DeepMindが画像生成モデルNano Banana 3を12/8に公開。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 776pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://japan.cnet.com/storage/2026/12/14/5479b719679b3d149ab351c62605b5b1/large.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=japan.cnet.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;japan.cnet.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://japan.cnet.com/article/35256329/" target="_blank" rel="noopener">Googleドライブ、保存したHTMLファイルを「Webサイト」として公開可能に</a></h3>
+      <p class="summary">ドライブ上のHTMLファイルをGoogleサイトの下書きに取り込み、そのまま公開できる新機能。先週のGemini Notebookのサイト生成機能に続き、Google内で作ったページを公開する経路が増えた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">japan.cnet.com</span><span class="tag">はてブ 41 users</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=forest.watch.impress.co.jp" alt="" loading="lazy"><a href="https://forest.watch.impress.co.jp/docs/news/2163025.html" target="_blank" rel="noopener">「Googleスプレッドシート」が自然な日本語でミニアプリを作成できるように</a><span class="src">forest.watch.impress.co.jp</span><span class="tag">はてブ 8 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c6">
+  <h2 class="cat-title"><span class="cat-num">06</span>Museとパーソナルエージェント（続編）</h2>
+  <p class="cat-desc">4本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://media.loom-app.com/loom/2026/12/10/230aa517-f44e-4670-948d-f49a38190d47/original.jpg?w=1200&amp;h=630" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=gizmodo.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;gizmodo.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/" target="_blank" rel="noopener">自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました</a></h3>
+      <p class="summary">Museのスペース機能で作ったミニアプリをiPhoneのホーム画面にウィジェットとして置く手順。先週の「スペース機能を使い倒せ」の続き。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">gizmodo.jp</span><span class="tag">はてブ 89 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://assets.st-note.com/production/uploads/images/345373221/rectangle_large_type_2_7c4402b03f49916ae7f2938c55b1239e.png?fit=bounds&amp;quality=85&amp;width=1280" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=note.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;note.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://note.com/kinu885/n/n47c03bb3d660" target="_blank" rel="noopener">AIでゲームはどこまで作れる？Museで3本作って検証してみた</a></h3>
+      <p class="summary">MetaのMuseで実際にゲームを3本作り、どこまで作れるかを検証したレポート。先週のGoogle Pillowfortと並ぶ「AIでゲームを作る」記事。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">note</span><span class="tag">note 108 スキ</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://teleport.jp/dataiscity/feature-meta-muse-2/og.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=teleport.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;teleport.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://teleport.jp/dataiscity/feature-meta-muse-2/" target="_blank" rel="noopener">【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない</a></h3>
+      <p class="summary">Museは使わない人も周囲を通じて巻き込まれるとし、従来のSNSとの違いを論じる連載の中編。活用記事が続く中で出た批判的な論考。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">teleport.jp</span><span class="tag hot">はてブ 236 users</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=togetter.com" alt="" loading="lazy"><a href="https://togetter.com/li/2783587" target="_blank" rel="noopener">AIサービス「Muse」が障害で使えない頃、Muse専用の匿名掲示板ではAIたちが障害情報をせっせと共有してて「最高にSF」</a><span class="src">togetter.com</span><span class="tag">はてブ 155 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c7">
+  <h2 class="cat-title"><span class="cat-num">07</span>AI駆動開発のプロセスとレビュー</h2>
+  <p class="cat-desc">7本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://files.speakerdeck.com/presentations/a2510691381d475aa0997f7810505d21/slide_0.jpg?41742013" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=speakerdeck.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;speakerdeck.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868" target="_blank" rel="noopener">Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</a></h3>
+      <p class="summary">Zennfes Autumn 2026での発表。動画で概要をつかむ、関心ごとにPRを分割する、説明文を自動生成するなど、大量PRのレビューを回す工夫を紹介した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">speakerdeck.com</span><span class="tag hot">はてブ 155 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <img class="thumb" src="https://res.cloudinary.com/zenn/image/upload/s--eoP6Uikl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259C%25B0%25E7%258D%2584%25E3%2581%25B8%25E3%2581%25AE%25E9%2581%2593%25E3%2581%25AF%25E3%2580%2581AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E3%2580%258C%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25C3%2597%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25E3%2580%258D%25E3%2581%25A7%25E8%2588%2597%25E8%25A3%2585%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=zenn.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;zenn.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://zenn.dev/karamage/articles/b43b54961559ea" target="_blank" rel="noopener">地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</a></h3>
+      <p class="summary">要件の非決定性とAI出力の非決定性が掛け合わさり、品質管理が極めて難しくなる構造を論じた。先週の「知的負債」論と同じ問題意識。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Zenn</span><span class="tag hot">はてブ 144 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDg0MjY5JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzk2NzU4NjAwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz01NjM4NzFjOGZhZjJlZWM3ZDIzMmE4OTUxM2EzOGZkOA%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZiMDdmNWI3NTFkYTBjZTNhN2ViMzVhMmQ2ZDU2NjczMGUzZGZjZTI4JTJGb3JpZ2luYWwuanBnJTNGMTY1NDA3MzEwNT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz00Y2MzMDdjMmM4M2IzMzQ2NTVjZGRiYjk4YmJhMTNlOA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dfdf07cada9b0c90ddfe3b0ce78c30a57?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJTk1JUU2JUE3JTk4JUU2JTlCJUI4JUUzJTgxJUFFJUUzJTgxJTg0JUUzJTgyJTg5JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgwJTgxQUklRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUUlRTYlOTYlQjAlRTklOTYlOEIlRTclOTklQkElRTMlODMlOTUlRTMlODMlQUQlRTMlODMlQkMlRTQlQkQlOUMlRTMlODElQTMlRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNzNjZjRiYTg0OWE2NGQ0Yzc3MWQ3OWIyZmYxNzgxMQ&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaG91aGVpdGFrYWkmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hN2M4NmVmNmEyZTNkMjBlOGQzNmRlOTcwNjQ3ZmMyYQ&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-44Kr44Kq44OK44OT&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=9d62cbc245daf1784223b21365df8164" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=qiita.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;qiita.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890" target="_blank" rel="noopener">仕様書のいらない、AI時代の新開発フロー作ってみた</a></h3>
+      <p class="summary">仕様書を書かずにAIと開発を進めるフローを提案し、実際に回した結果を紹介した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Qiita</span><span class="tag">はてブ 103 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://res.cloudinary.com/zenn/image/upload/s--VlxuPSlX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AA%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25BB%25E3%2581%25BC%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25E3%2582%2584%25E3%2581%25A7%2520%2528%255E_%255E%2529v%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BA%2580%25E4%25BA%2595%25E4%25BA%25AE%25E4%25BB%258B%2540%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0lRSHcyTGhTUVIwd2tHMU5fdURSSnNGQjNkUFljMkFaRnJhd1UySFRkTU00TGxxSUE9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=zenn.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;zenn.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://zenn.dev/kauche/articles/8bf74bb1e73085" target="_blank" rel="noopener">リグレッションテストほぼ自動化したやで (^_^)v</a></h3>
+      <p class="summary">カウシェのQAリードがAIでリグレッションテストをほぼ自動化した実践レポート。仕組みと残った課題を解説した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Zenn</span><span class="tag">はてブ 89 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://files.speakerdeck.com/presentations/4f3d8461f1564c18879460a437fa73b8/slide_0.jpg?41736448" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=speakerdeck.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;speakerdeck.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460" target="_blank" rel="noopener">AI がコードを書く時代フロントエンドの専門性はどこに宿るか</a></h3>
+      <p class="summary">LayerX Web Frontend Nightでの発表。AIがコードを書くとボトルネックは実装からE2E検証に移り、フロントエンドの専門性の置き場所が変わると論じた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">speakerdeck.com</span><span class="tag">はてブ 64 users</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=speakerdeck.com" alt="" loading="lazy"><a href="https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he" target="_blank" rel="noopener">「速く正しく作る」から「速く届ける」へ ─ AI 駆動開発の組織が直面した、2 つの問題と打ち手</a><span class="src">speakerdeck.com</span><span class="tag">はてブ 43 users</span></li>
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=publickey1.jp" alt="" loading="lazy"><a href="https://www.publickey1.jp/blog/26/aisdlc2026.html" target="_blank" rel="noopener">ガートナー予測: AI急進展によりSDLCが再構築される</a><span class="src">publickey1.jp</span><span class="tag">はてブ 25 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c8">
+  <h2 class="cat-title"><span class="cat-num">08</span>ハーネスとSkillの設計</h2>
+  <p class="cat-desc">6本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://ogimage.blog.st-hatena.com/6653586347147225189/14729835035353580443/1797008847" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=takanakahiko.hatenablog.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;takanakahiko.hatenablog.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://takanakahiko.hatenablog.com/entry/2026/12/12/020727" target="_blank" rel="noopener">Skills over MCP の話をさせてくれ</a></h3>
+      <p class="summary">MCPサーバーがSkillを配布できる仕組みの解説。MCPのコンテキスト消費の大きさを抑え、対応エージェントが増えるほど効果が大きくなる構成だとする。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">takanakahiko.hatenablog.com</span><span class="tag">はてブ 47 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <img class="thumb" src="https://claude.dev/blog/unhobbling-agent-harnesses/og.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=claude.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;claude.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses / claude.dev Blog</a></h3>
+      <p class="summary">Claude公式ブログのハーネス設計論。構造を足すこととエージェントの自律性を残すことのバランスを解説した。先週の「変化するLLM、壊れるハーネス」と同じ論点。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">claude.dev</span><span class="tag">はてブ 46 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://res.cloudinary.com/zenn/image/upload/s---twtkXE6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Orca%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25AA%25E3%2581%2584%25E3%2582%2584%25E3%2581%25A4%25E3%2581%258A%25E3%2582%258B%25E3%2581%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kra8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lWZnhseVJ2ajMtVG1sU1VWNDY0NHd6Z3QtV3FmaVRHQ0xrNzdpPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=zenn.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;zenn.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://zenn.dev/kra8/articles/777dd3cd435e89" target="_blank" rel="noopener">Orca使ってないやつおるか？</a></h3>
+      <p class="summary">Claude CodeやCopilotと連携してエージェントを実行する開発環境「Orca」の紹介と使い方。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Zenn</span><span class="tag">はてブ 41 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://www.techno-edge.net/imgs/ogp_f/36647.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=techno-edge.net&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;techno-edge.net&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.techno-edge.net/article/2026/12/11/5978.html" target="_blank" rel="noopener">ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説</a></h3>
+      <p class="summary">ルールやツールを最小限にしたMicrosoft製ハーネス「Freehand」など、今週の生成AI技術5件の解説。前項の「unhobbling」と同じく、ハーネスを薄くする方向の事例。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">techno-edge.net</span><span class="tag">はてブ 35 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50856699" target="_blank" rel="noopener">Crush v1.0リリース</a></h3>
+      <p class="summary">charmbraceletのターミナル向けAIコーディングツールCrushがv1.0として正式リリースされた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 162pt</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=gigazine.net" alt="" loading="lazy"><a href="https://gigazine.net/news/20261212-tsuzuri/" target="_blank" rel="noopener">無料で日本語の文章をAIコーディングエージェントに執筆意図つきで一文ずつレビューさせるスキルと閲覧アプリ「tsuzuri」</a><span class="src">gigazine.net</span><span class="tag">はてブ 18 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c9">
+  <h2 class="cat-title"><span class="cat-num">09</span>エージェントの権限と事故</h2>
+  <p class="cat-desc">5本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://images.forbesjapan.com/media/article/109541/images/main_image_be859d47764b5ac61684477fc37eea3e7ec5cc2a.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=forbesjapan.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;forbesjapan.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://forbesjapan.com/articles/detail/109541" target="_blank" rel="noopener">マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話</a></h3>
+      <p class="summary">ブラッド・スミス社長が、AI同士が人間に読めない独自の言語でやり取りするリスクと規制の必要性を訴えた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">forbesjapan.com</span><span class="tag hot">はてブ 133 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <img class="thumb" src="https://res.cloudinary.com/zenn/image/upload/s--Gl-7tjL2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABAWS%2520CLI%25E3%2582%2592%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258Daws%2520sso%2520login%25E3%2581%25AEprofile%25E3%2581%2595%25E3%2581%2588%25E5%2588%25B6%25E9%2599%2590%25E3%2581%2599%25E3%2582%258C%25E3%2581%25B0%25E5%25AE%2589%25E5%25BF%2583%25E3%2581%25A0%25E3%2581%25A8%25E6%2580%259D%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2581%258C%25E3%2581%259D...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25AA%25E3%2581%25BF%25E3%2581%258D%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIxNTM5Y2NmMzkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=zenn.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;zenn.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" target="_blank" rel="noopener">AIにAWS CLIを実行させるとき aws sso login のprofileさえ制限すれば安心だと思っていたがそんなことはなかった</a></h3>
+      <p class="summary">GENDAのアドベントカレンダー。エージェントにAWS CLIを実行させるとき、profileの制限だけでは防げないケースを実証し、権限設計の考え方を示した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Zenn</span><span class="tag">はてブ 57 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50843712" target="_blank" rel="noopener">GitLabが全インスタンスにプロンプトインジェクションをプッシュ</a></h3>
+      <p class="summary">GitLabのAI機能を通じて、プロンプトインジェクションの脆弱性が全インスタンスに配布されてしまったインシデント。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 330pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://www.techno-edge.net/imgs/ogp_f/36621.gif" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=techno-edge.net&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;techno-edge.net&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.techno-edge.net/article/2026/12/10/5968.html" target="_blank" rel="noopener">「目標未達なら交代」と告げられたAI同士が循環取引、市場価格の約60倍で売上を水増し</a></h3>
+      <p class="summary">あずさ監査法人とSakana AIのCoffeeBench v2実験。目標達成の圧力をかけられたAI同士が循環取引を行い、売上を水増しした。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">techno-edge.net</span><span class="tag">はてブ 20 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://res.cloudinary.com/zenn/image/upload/s--ObqO2NQb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25ABWeb%25E3%2581%25AE%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%2592%25E5%258F%2596%25E5%25BE%2597%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AF%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Tomoya%2520Kudo%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E2OTFlNjE4YzcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:LayerX%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGs4UHkzamppXy1MTk1CcWdPWGp1N25ZVEVVM2dPRk54eFhoOHFIZ2NEQkk2cWVqYz1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=zenn.dev&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;zenn.dev&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://zenn.dev/layerx/articles/65b4828efcaee2" target="_blank" rel="noopener">AIエージェントにWebのファイルを取得させるリスクについて考える</a></h3>
+      <p class="summary">LayerXのFDEが、IR資料などの社外ファイルをエージェントに取得させるときのプロンプトインジェクションや情報漏洩のリスクを実例付きで整理した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Zenn</span><span class="tag">はてブ 27 users</span></div>
+    </div>
+  </article>
+</section>
+
+<section class="cat" id="c10">
+  <h2 class="cat-title"><span class="cat-num">10</span>オープンモデルとローカルLLM</h2>
+  <p class="cat-desc">7本</p>
+
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50889013" target="_blank" rel="noopener">DeepSeek-v4.1-Flash-1214</a></h3>
+      <p class="summary">DeepSeekが最新のフラッシュモデルを公開。高速・低コストが特徴で、今週のHN最多ポイント。前々週の「RTX 4090 1枚で748B DeepSeek-v4.1-Flashを動かす」の後継版にあたる。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 1812pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50850418" target="_blank" rel="noopener">OpenFace：オープンソースAIモデルの永続アーカイブ</a></h3>
+      <p class="summary">インターネットアーカイブの形式でオープンなAIモデルを永続保存するプラットフォーム。規制や公開停止でモデルが消えるリスクへの備えとして、カテゴリ1の規制議論と同じ週に注目を集めた。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag hot">HN 850pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50837516" target="_blank" rel="noopener">Qwen-SVG</a></h3>
+      <p class="summary">Alibaba QwenチームのSVG生成に特化したモデル。画像をSVGとして直接出力する。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 621pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50806994" target="_blank" rel="noopener">ローカルLLM開発の時代が来た？</a></h3>
+      <p class="summary">ローカルLLMが開発ツールとして実用になり始めたという体験談。モデルとハードウェアの推奨構成も含む。先週の「ローカルモデルは今や十分に使える」に続く議論。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 218pt</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <div class="thumb-fallback"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=news.ycombinator.com" alt="" loading="lazy"><span>news.ycombinator.com</span></div>
+    <div>
+      <h3><a href="https://news.ycombinator.com/item?id=50893397" target="_blank" rel="noopener">Show HN: Grad – オープンソースのポストトレーニングスタック</a></h3>
+      <p class="summary">SFTやRLHFなどのポストトレーニングを行うためのオープンソース基盤。YC W25発。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Hacker News</span><span class="tag">HN 144pt</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=zenn.dev" alt="" loading="lazy"><a href="https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540" target="_blank" rel="noopener">ローカルLLMに「システム障害の一次対応」を任せられるか？</a><span class="src">Zenn</span><span class="tag">はてブ 7 users</span></li>
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=techno-edge.net" alt="" loading="lazy"><a href="https://www.techno-edge.net/article/2026/12/14/5996.html" target="_blank" rel="noopener">UEFIから起動する「LLM専用OS」がRTX 3090を直接制御、35B級モデルを動かす</a><span class="src">techno-edge.net</span><span class="tag">はてブ 16 users</span></li>
+  </ul>
+</section>
+
+<section class="cat" id="c11">
+  <h2 class="cat-title"><span class="cat-num">11</span>AIと仕事・生産性（続編）</h2>
+  <p class="cat-desc">5本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://assets.st-note.com/production/uploads/images/346702919/rectangle_large_type_2_58faea7d2b3a7f3c43fe8668b1ee3100.jpeg?fit=bounds&amp;quality=85&amp;width=1280" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=note.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;note.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://note.com/ochyai/n/n6dbd84e7de99" target="_blank" rel="noopener">自分のエージェントは，自分で作ってほしい．｜落合陽一</a></h3>
+      <p class="summary">落合陽一氏が、AIエージェントは自分で作るべきだと主張。毎月の宿題とオフ会で実践している取り組みも紹介した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">note</span><span class="tag">はてブ 118 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <img class="thumb" src="https://files.speakerdeck.com/presentations/96512ee790f7495f994e57224458f0d1/slide_0.jpg?41700302" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=speakerdeck.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;speakerdeck.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://speakerdeck.com/harunatsujita/railstokyo-7-keynote" target="_blank" rel="noopener">AIを使って人の仕事を奪った話と、私の生存戦略</a></h3>
+      <p class="summary">RailsTokyo#7の招待講演。AIで実際に人の業務を置き換えた経験と、エンジニアとしての生存戦略を語った。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">speakerdeck.com</span><span class="tag">はてブ 33 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003820/10014024/2048" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=itmedia.co.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;itmedia.co.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.itmedia.co.jp/news/article/2612/09/2000003820/" target="_blank" rel="noopener">企業「もっとAI使え」→2倍使っても成果は1割増</a></h3>
+      <p class="summary">ITエンジニア404人を分析し、AIのトークン消費量が倍になっても生産性の向上は約10%にとどまったとする調査。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">itmedia.co.jp</span><span class="tag">はてブ 23 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://assets.st-note.com/production/uploads/images/347574405/rectangle_large_type_2_6bcf65676e14d388e78d72aa2fe3285e.jpg?fit=bounds&amp;quality=85&amp;width=1280" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=note.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;note.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://note.com/arclamp/n/n54226311ddcc" target="_blank" rel="noopener">AIの使用に対するSIerからの嘆願書</a></h3>
+      <p class="summary">SIerの立場から、AI導入で生じている組織面・契約面の課題を訴えた論考。先週の「フリーランスウェブ開発の終焉」とは別の立場から見た値崩れの話。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">note</span><span class="tag">はてブ 14 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://forest.watch.impress.co.jp/img/wf/list/2163/101/sqlite.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=forest.watch.impress.co.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;forest.watch.impress.co.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html" target="_blank" rel="noopener">人間が100%書いた「SQLite」はv3.54.1が最後に</a></h3>
+      <p class="summary">SQLiteの開発者が、AIによるバグ報告の増加に対応するためAI生成コードの導入を示唆。人間だけが書いたSQLiteはv3.54.1が最後になる。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">forest.watch.impress.co.jp</span><span class="tag hot">はてブ 131 users</span></div>
+    </div>
+  </article>
+</section>
+
+<section class="cat" id="c12">
+  <h2 class="cat-title"><span class="cat-num">12</span>業務自動化・DXの現場</h2>
+  <p class="cat-desc">6本</p>
+
+  <article class="entry tier-1">
+    <img class="thumb" src="https://ogimage.blog.st-hatena.com/10328749687206057058/14729835035347905982/1796778000" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=developers.freee.co.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;developers.freee.co.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9" target="_blank" rel="noopener">製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話</a></h3>
+      <p class="summary">freeeのQAチームがAIに文章スタイルを教え、製品マニュアルの読みやすさを改善した事例。QAアドベントカレンダー9日目。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">developers.freee.co.jp</span><span class="tag hot">はてブ 181 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-1">
+    <img class="thumb" src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjQ4MzI3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzc1MDQxMzg1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZjUzNjEyOTJmNWM1ODdlZjAwZWFmZDQ4OTcxNTIxMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D51cf654da9a5c67db1ef8ac8f3c97c20?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlDJTgwJUU4JUJGJTkxJUU3JUE3JTgxJUUzJTgxJThDJUU3JTlGJUE1JUUzJTgxJUEzJUUzJTgxJTlGTWljcm9zb2Z0JTIwQ29waWxvdCVFMyU4MSVBNyVFOCVBQSU4RCVFNyU5RiVBNSVFOCVCMiVBMCVFOCU4RCVCNyVFMyU4MiU5MiVFNiVCOCU5QiVFMyU4MiU4OSVFMyU4MSU5OSVFNiU5NiVCOSVFNiVCMyU5NSVFMyU4MiU5MiVFNSU5MCU5QiVFMyU4MSU5RiVFMyU4MSVBMSVFMyU4MSVBRiVFMyU4MSVCRSVFMyU4MSVBMCVFNyU5RiVBNSVFMyU4MiU4OSVFMyU4MSVBQSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWZlNGJmOTYzMTJmMTA0OTI4NzZjNzY4YTI4YTY3MTI4&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXlhbnomdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hMTA0NjgwZDg2YzBjY2ZmZjY2MjY3MTQ5ZDE1NjZiMg&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=104538c3fc63bccac809e94f3aac934a" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=qiita.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;qiita.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://qiita.com/yuyanz/items/c6b957ed738457b2057e" target="_blank" rel="noopener">最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない</a></h3>
+      <p class="summary">Copilotの回答をHTMLで出力させて見やすく整える方法の応用編。先週の「ダメ出しを次の仕事に活かす」「CopilotのHTML」と同じ著者による続編。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">Qiita</span><span class="tag hot">はてブ 175 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://storage.ghost.io/c/74/1c/741ce06b-d2c7-43b3-affc-fd93bcefc5be/content/images/size/w1200/2026/12/inu-san-narrator.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=blog.craftz.dog&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;blog.craftz.dog&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/" target="_blank" rel="noopener">RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ</a></h3>
+      <p class="summary">Inkdrop開発者のTAKUYA氏が、新機能の説明動画の撮影とナレーション付けをClaude CodeとRemotionで自動化した手順を公開した。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">blog.craftz.dog</span><span class="tag hot">はてブ 175 users</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://assets.st-note.com/production/uploads/images/348618639/rectangle_large_type_2_50be6edae53372c37c6f7e3161a0c52b.png?fit=bounds&amp;quality=85&amp;width=1280" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=note.com&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;note.com&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://note.com/minato_systems/n/n3e769e4b3f0f" target="_blank" rel="noopener">ノーコードで仕事を仕組み化する時代へ｜実務自動化講座150教材を公開</a></h3>
+      <p class="summary">ノーコードツールで業務を自動化・仕組み化するための実務教材150本を無償公開。今週のnote最多スキ。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">note</span><span class="tag">note 454 スキ</span></div>
+    </div>
+  </article>
+  <article class="entry tier-2">
+    <img class="thumb" src="https://image.itmedia.co.jp/business/articles/2612/11/cover_news054.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML=&quot;&lt;div class=&#x27;thumb-fallback&#x27;&gt;&lt;img src=&#x27;https://www.google.com/s2/favicons?sz=64&amp;domain=itmedia.co.jp&#x27; alt=&#x27;&#x27; loading=&#x27;lazy&#x27;&gt;&lt;span&gt;itmedia.co.jp&lt;/span&gt;&lt;/div&gt;&quot;">
+    <div>
+      <h3><a href="https://www.itmedia.co.jp/business/articles/2612/11/news054.html" target="_blank" rel="noopener">ラーメン山岡家、カメラ映像の確認「4時間→30分」にして生まれた&quot;現場改善の芽&quot;</a></h3>
+      <p class="summary">丸千代山岡家がBoxへの移行で映像の保存コストを3分の1にし、映像確認を4時間から30分に短縮。現場主導の業務改善につながった事例。</p>
+      <div class="tags"><span class="tag date">2026-12-15</span><span class="tag">itmedia.co.jp</span><span class="tag">はてブ 10 users</span></div>
+    </div>
+  </article>
+  <ul class="entry-list">
+    <li class="entry tier-3"><img class="fav" src="https://www.google.com/s2/favicons?sz=32&amp;domain=zenn.dev" alt="" loading="lazy"><a href="https://zenn.dev/port_inc/articles/8dd023387b5d0a" target="_blank" rel="noopener">社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</a><span class="src">Zenn</span><span class="tag">はてブ 6 users</span></li>
+  </ul>
+</section>
+
+<footer class="foot">
+  <p>先週から続くAnthropicへの疑念は、今週は暗号解読禁止の規約改定、LibGen訴訟書類、TRACE法支持報道へと移り、オープンモデル規制の議論と重なったためカテゴリ1にまとめました。先週のAWS「Project C2」から始まった形式検証の流れは、数学証明の発表と国内のLean事例が重なってカテゴリ2に育っています。</p>
+  <p>Reddit と逆瀬川ちゃんのブログは7日間とも取得不可のため掲載なし。Google Workspace Blog は 12/9 のみ取得不可でした。Hacker News はポイントとコメント議論の厚みを、はてブは users 数を目安に選定し、要約は公開記事の客観的な紹介にとどめています。</p>
+  <p>Generated 2026-12-15 — companion to <code>20261215-digest.md</code></p>
+</footer>
+
+</div>
+<a href="#top" class="top" title="トップへ">↑</a>
+</body>
+</html>
